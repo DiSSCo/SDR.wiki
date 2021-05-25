@@ -9,3 +9,8 @@ Hussein, Burhan & Malik, Owais & Ong, Wee-Hong & Slik, Johan. (2021). Applicatio
 [PASCAL (Pattern Analysis, Statistical Modelling and Computational Learning)  VOC (Visual Object Classes) Project](http://host.robots.ox.ac.uk/pascal/VOC/)
 
 [Understanding Pascal VOC and COCO Annotations for Object Detection](https://pub.towardsai.net/understanding-coco-and-pascal-voc-annotations-for-object-detection-bb8ffbbb36e3)
+
+[Computer Vision Annotation Tool (CVAT)](https://github.com/openvinotoolkit/cvat/#computer-vision-annotation-tool-cvat)
+
+[dhSegment](https://dhsegment.readthedocs.io/en/latest/intro/intro.html#use-cases)
+
