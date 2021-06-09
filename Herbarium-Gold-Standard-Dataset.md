@@ -39,12 +39,12 @@ The JSON file has entries for each of the 250 specimens identified through the s
 |ht | whether the line was typed (t), handwritten (h) or a combination of both (ht). for the latter category, (th) may also be used erroneously. |
 |score | line accuracy score of 0, 0.5 or 1. 0,5 may occur as well. |
 |note | Darwin Core terms (&#124;-separated) whose GBIF-published values were positively matched in the text line |
-|location | positive presence of this entity is indicated with 'x' |
-|data| positive presence of this entity is indicated with 'x' |
-|taxon| positive presence of this entity is indicated with 'x' |
-|barcode| positive presence of this entity is indicated with 'x' |
-|person| positive presence of this entity is indicated with 'x' |
-|typestatus| positive presence of this entity is indicated with 'x' |
+|location | positive presence of this entity is indicated with the value of the recognized Darwin Core term |
+|data| positive presence of this entity is indicated with the value of the recognized Darwin Core term |
+|taxon| positive presence of this entity is indicated with the value of the recognized Darwin Core term |
+|barcode| positive presence of this entity is indicated with the value of the recognized Darwin Core term |
+|person| positive presence of this entity is indicated with the value of the recognized Darwin Core term |
+|typestatus| positive presence of this entity is indicated with the value of the recognized Darwin Core term |
 
 | gcvoutput| description |
 |-----------------------|------|
